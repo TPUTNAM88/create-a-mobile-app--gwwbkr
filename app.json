@@ -1,34 +1,36 @@
 {
   "expo": {
-    "name": "create-a-mobile-app-",
-    "slug": "create-a-mobile-app",
+    "name": "PowerSave Calculator",
+    "slug": "powersave-calculator",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/app-icon-ruy.png",
+    "icon": "./assets/images/app-icon-powersave.png",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "splash": {
-      "image": "./assets/images/app-icon-ruy.png",
+      "image": "./assets/images/app-icon-powersave.png",
       "resizeMode": "contain",
-      "backgroundColor": "#000000"
+      "backgroundColor": "#10B981"
     },
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.placeholder.app",
+      "bundleIdentifier": "com.powersave.calculator",
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false
       }
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/images/app-icon-ruy.png",
-        "backgroundColor": "#000000"
+        "foregroundImage": "./assets/images/app-icon-powersave.png",
+        "backgroundColor": "#10B981"
       },
       "edgeToEdgeEnabled": true,
-      "package": "com.placeholder.app"
+      "package": "com.powersave.calculator",
+      "versionCode": 1,
+      "permissions": []
     },
     "web": {
-      "favicon": "./assets/images/final_quest_240x240.png",
+      "favicon": "./assets/images/app-icon-powersave.png",
       "bundler": "metro"
     },
     "plugins": [
@@ -36,12 +38,13 @@
       "expo-router",
       "expo-web-browser"
     ],
-    "scheme": "createamobileapp",
+    "scheme": "powersavecalculator",
     "experiments": {
       "typedRoutes": true
     },
     "extra": {
-      "router": {}
+      "router": {},
+      "backendUrl": "https://22ycgxc3d7uxvhhhqc78x8v8frsppeek.app.specular.dev"
     }
   }
 }

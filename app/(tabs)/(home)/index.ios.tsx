@@ -58,6 +58,14 @@ export default function HomeScreen() {
     }
   };
 
+  const handleReset = () => {
+    console.log("User tapped Reset button");
+    setElectricityPrice("");
+    setNumberOfDevices("");
+    setHoursPerDay("");
+    setShowResults(false);
+  };
+
   const handleViewYearlySavings = () => {
     console.log("User tapped View Yearly Savings");
     if (isPremium) {
@@ -103,7 +111,7 @@ export default function HomeScreen() {
           </View>
           <Text style={styles.title}>PowerSave Calculator</Text>
           <Text style={styles.subtitle}>
-            Estimate your electricity savings with smart home automation
+            Estimate your electricity savings from smart home automation
           </Text>
         </View>
 
@@ -150,6 +158,9 @@ export default function HomeScreen() {
             />
           </View>
 
+          {/* Extra spacing before buttons */}
+          <View style={styles.buttonSpacing} />
+
           <TouchableOpacity 
             style={[styles.calculateButton, !isFormValid && styles.buttonDisabled]}
             onPress={handleCalculate}
@@ -162,6 +173,19 @@ export default function HomeScreen() {
               color="#FFFFFF" 
             />
             <Text style={styles.calculateButtonText}>Calculate Savings</Text>
+          </TouchableOpacity>
+
+          <TouchableOpacity 
+            style={styles.resetButton}
+            onPress={handleReset}
+          >
+            <IconSymbol 
+              ios_icon_name="arrow.counterclockwise" 
+              android_material_icon_name="refresh" 
+              size={20} 
+              color={colors.text} 
+            />
+            <Text style={styles.resetButtonText}>Reset</Text>
           </TouchableOpacity>
         </View>
 
@@ -237,9 +261,9 @@ export default function HomeScreen() {
                     size={32} 
                     color={colors.accent} 
                   />
-                  <Text style={styles.premiumLockedTitle}>Unlock Yearly Projections</Text>
+                  <Text style={styles.premiumLockedTitle}>Unlock Premium Features</Text>
                   <Text style={styles.premiumLockedSubtext}>
-                    See your annual savings potential
+                    Unlock yearly savings projections and smart home automation recommendations
                   </Text>
                   <View style={styles.premiumBadge}>
                     <IconSymbol 
@@ -266,6 +290,13 @@ export default function HomeScreen() {
           />
           <Text style={styles.infoText}>
             Calculations assume 60W per device and 20% energy reduction with smart automation.
+          </Text>
+        </View>
+
+        {/* Footer */}
+        <View style={styles.footer}>
+          <Text style={styles.footerText}>
+            Estimates are based on average device wattage and typical automation savings. Actual results may vary.
           </Text>
         </View>
       </ScrollView>
@@ -302,7 +333,7 @@ export default function HomeScreen() {
               </View>
               <Text style={styles.modalTitle}>Unlock Premium</Text>
               <Text style={styles.modalSubtitle}>
-                Get yearly savings projections and advanced insights
+                Unlock yearly savings projections and smart home automation recommendations
               </Text>
             </View>
 
@@ -323,7 +354,7 @@ export default function HomeScreen() {
                   size={24} 
                   color={colors.primary} 
                 />
-                <Text style={styles.featureText}>Advanced energy insights</Text>
+                <Text style={styles.featureText}>Smart home automation recommendations</Text>
               </View>
               <View style={styles.featureItem}>
                 <IconSymbol 
@@ -366,6 +397,7 @@ const styles = StyleSheet.create({
   },
   scrollContent: {
     padding: 20,
+    paddingBottom: 40,
   },
   header: {
     alignItems: 'center',
@@ -444,6 +476,9 @@ const styles = StyleSheet.create({
     fontSize: 16,
     color: colors.text,
   },
+  buttonSpacing: {
+    height: 16,
+  },
   calculateButton: {
     backgroundColor: colors.primary,
     borderRadius: 12,
@@ -460,6 +495,23 @@ const styles = StyleSheet.create({
     color: '#FFFFFF',
     fontSize: 16,
     fontWeight: '700',
+    marginLeft: 8,
+  },
+  resetButton: {
+    backgroundColor: colors.background,
+    borderWidth: 2,
+    borderColor: colors.border,
+    borderRadius: 12,
+    padding: 18,
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    marginTop: 12,
+  },
+  resetButtonText: {
+    color: colors.text,
+    fontSize: 16,
+    fontWeight: '600',
     marginLeft: 8,
   },
   resultsContainer: {
@@ -546,12 +598,14 @@ const styles = StyleSheet.create({
     color: colors.text,
     marginTop: 16,
     marginBottom: 8,
+    textAlign: 'center',
   },
   premiumLockedSubtext: {
     fontSize: 14,
     color: colors.textSecondary,
     textAlign: 'center',
     marginBottom: 16,
+    paddingHorizontal: 10,
   },
   premiumBadge: {
     flexDirection: 'row',
@@ -573,7 +627,7 @@ const styles = StyleSheet.create({
     padding: 16,
     flexDirection: 'row',
     alignItems: 'flex-start',
-    marginBottom: 32,
+    marginBottom: 16,
   },
   infoText: {
     flex: 1,
@@ -581,6 +635,20 @@ const styles = StyleSheet.create({
     color: colors.textSecondary,
     marginLeft: 12,
     lineHeight: 18,
+  },
+  footer: {
+    backgroundColor: colors.card,
+    borderRadius: 12,
+    padding: 16,
+    marginBottom: 32,
+    borderLeftWidth: 4,
+    borderLeftColor: colors.secondary,
+  },
+  footerText: {
+    fontSize: 12,
+    color: colors.textSecondary,
+    lineHeight: 18,
+    fontStyle: 'italic',
   },
   modalOverlay: {
     flex: 1,
