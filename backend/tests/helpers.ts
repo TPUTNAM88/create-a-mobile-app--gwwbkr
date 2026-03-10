@@ -1,5 +1,8 @@
 import { afterAll } from "bun:test";
 
+// Set test mode flag for endpoint detection
+process.env.TEST_MODE = "true";
+
 const BASE_URL = process.env.TEST_BASE_URL || "http://localhost:3001";
 
 /**
