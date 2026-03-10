@@ -1,0 +1,102 @@
+
+===========================================
+POWERSAVE CALCULATOR - TERMINAL COMMANDS
+===========================================
+
+⚠️ IMPORTANT: I cannot run these commands for you. You must run them yourself in your terminal.
+
+---
+
+STEP 1: INSTALL EAS CLI
+Run this command once on your computer:
+
+npm install -g eas-cli
+
+---
+
+STEP 2: LOGIN TO EXPO
+Run this to login with your Expo account:
+
+eas login
+
+(Enter your Expo username and password when prompted)
+
+---
+
+STEP 3: BUILD THE ANDROID APK
+Navigate to your project folder, then run:
+
+eas build --platform android --profile production
+
+This will:
+- Upload your code to Expo's servers
+- Build the APK in the cloud
+- Take 10-20 minutes
+- Give you a download link when complete
+
+---
+
+STEP 4: CHECK BUILD STATUS
+If you need to check on your build:
+
+eas build:list
+
+---
+
+ALTERNATIVE: BUILD LOCALLY (Advanced)
+If you want to build on your own computer instead of Expo's cloud:
+
+eas build --platform android --profile production --local
+
+Note: This requires Android SDK and more setup.
+
+---
+
+OPTIONAL: VIEW BUILD LOGS
+If the build fails and you need to see why:
+
+eas build:view [build-id]
+
+---
+
+OPTIONAL: CONFIGURE PROJECT (Already Done)
+The project is already configured, but if you need to reconfigure:
+
+eas build:configure
+
+---
+
+===========================================
+WHAT HAPPENS DURING THE BUILD
+===========================================
+
+1. EAS CLI uploads your project code
+2. Expo's servers install dependencies
+3. The Android APK is compiled
+4. The APK is signed with your credentials
+5. You get a download link
+
+The APK will be ready to:
+- Install on Android devices for testing
+- Upload to Google Play Store
+- Share with beta testers
+
+===========================================
+
+NEXT STEPS AFTER BUILDING:
+
+1. Download the APK from the link provided
+2. Test it on an Android device
+3. Generate the app icon using the built-in generator
+4. Take screenshots of the app
+5. Upload to Google Play Console
+6. Submit for review
+
+===========================================
+
+NEED HELP?
+- Expo Docs: https://docs.expo.dev/build/introduction/
+- EAS Build Guide: https://docs.expo.dev/build/setup/
+- Expo Forums: https://forums.expo.dev
+
+===========================================

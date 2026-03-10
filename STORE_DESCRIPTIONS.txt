@@ -1,0 +1,87 @@
+
+===========================================
+POWERSAVE CALCULATOR - GOOGLE PLAY STORE
+===========================================
+
+SHORT DESCRIPTION (80 characters):
+Estimate electricity savings from smart home automation. Save money effortlessly!
+
+---
+
+LONG DESCRIPTION:
+
+Save Money with Smart Home Automation
+
+PowerSave Calculator helps homeowners understand how much money they can save on their electricity bills by using smart home devices and automation.
+
+How It Works:
+Simply enter three pieces of information:
+• Your electricity price per kWh
+• Number of lights or devices you use
+• Hours used per day
+
+The app instantly calculates:
+✓ Your estimated monthly electricity cost
+✓ Potential monthly savings with 20% automation efficiency
+✓ Yearly savings projections (Premium feature)
+
+Why PowerSave Calculator?
+🌱 Eco-Friendly: Reduce your carbon footprint while saving money
+💡 Smart Insights: Get personalized recommendations for smart home automation
+📊 Clear Results: Easy-to-understand savings estimates
+🔒 Premium Features: Unlock yearly projections and automation recommendations
+
+Perfect For:
+• Homeowners considering smart home upgrades
+• Energy-conscious individuals
+• Anyone looking to reduce electricity bills
+• Smart home enthusiasts
+
+Key Features:
+• Simple, intuitive calculator interface
+• Real-time savings calculations
+• Based on industry-standard device wattage (100W average)
+• 20% automation efficiency model
+• Clean, modern design
+• Dark mode support
+• No ads in basic version
+
+Premium Unlock:
+Upgrade to access:
+• Yearly savings projections
+• Smart home automation recommendations
+• Advanced energy-saving tips
+• Priority support
+
+Privacy & Transparency:
+• No personal data collection
+• All calculations done locally on your device
+• No account required for basic features
+
+Note: Estimates are based on average device wattage and typical automation savings. Actual results may vary depending on your specific devices, usage patterns, and local electricity rates.
+
+Start saving money and energy today with PowerSave Calculator!
+
+---
+
+KEYWORDS:
+smart home, electricity calculator, energy savings, power calculator, electricity bill, home automation, energy efficiency, cost savings, utility calculator, green energy, eco friendly, smart devices, power consumption, electricity cost, energy monitor
+
+---
+
+PROMO TEXT (170 characters):
+Calculate your electricity savings with smart home automation. Enter your usage details and see how much you can save monthly and yearly. Start saving today!
+
+---
+
+WHAT'S NEW (Release Notes):
+Version 1.0.0
+• Initial release
+• Calculate monthly electricity costs
+• Estimate savings with smart automation
+• Premium yearly projections
+• Clean, modern interface
+• Dark mode support
+• Reset functionality for quick recalculations
+
+===========================================
